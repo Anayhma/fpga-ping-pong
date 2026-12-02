@@ -2,9 +2,6 @@
 -- Company: 
 -- Engineer: Stevie Noel 
 -- Module Name: LED_PONG_BASYS3 - Behavioral
--- Project Name: 
--- Target Devices: 
--- Tool Versions: 
 -- Description: Connects the two-player Ping-Pong game to the Basys3 FPGA.
 -- Instantiates LED_PONG to control the game operation.
 -- Instantiates SevenSegmentDriver to display both players' scores.
